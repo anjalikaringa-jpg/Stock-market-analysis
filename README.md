@@ -48,9 +48,9 @@ This will produce:
 ![Trend Chart](trend_chart.png)
 
 ```
-Loaded 397 rows of real TCS (NSE) stock data
-Based on the last 60 days, the short-term trend looks UPWARD.
-Trend slope: 1.9996 rupees/day
+Loaded 136 rows of real TCS (NSE) stock data
+Based on the last 60 days, the short-term trend looks DOWNWARD.
+Trend slope: -22.6636 rupees/day
 ```
 
 ## What I learned
